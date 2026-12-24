@@ -1,89 +1,264 @@
-<mxfile host="app.diagrams.net" agent="Qoder" version="24.7.8">
+<mxfile host="65bd71144e">
     <diagram id="gym-system" name="system design">
-        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1360" math="0" shadow="0" background="#FFFFFF">
+        <mxGraphModel dx="1280" dy="992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1900" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="title" value="gym · system design — member &amp; admin functionality" style="text;html=1;align=left;verticalAlign=top;fontFamily=Anton;fontSize=28;fontColor=#0B0B0D;" vertex="1" parent="1"><mxGeometry x="40" y="26" width="960" height="40" as="geometry"/></mxCell>
-                <mxCell id="subtitle" value="Laravel 13 · Inertia v3 · Fortify · SQLite — the Ironhaus screens (design.fig) mapped onto the app that exists today" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=12;fontColor=#5C6472;" vertex="1" parent="1"><mxGeometry x="42" y="76" width="1120" height="22" as="geometry"/></mxCell>
-                <mxCell id="band-member" value="MEMBER JOURNEY" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" vertex="1" parent="1"><mxGeometry x="40" y="140" width="1790" height="330" as="geometry"/></mxCell>
-                <mxCell id="band-admin" value="ADMIN OPERATIONS" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" vertex="1" parent="1"><mxGeometry x="40" y="510" width="1790" height="330" as="geometry"/></mxCell>
-                <mxCell id="band-core" value="APPLICATION CORE — SHARED BY BOTH" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" vertex="1" parent="1"><mxGeometry x="40" y="880" width="1790" height="330" as="geometry"/></mxCell>
-                <mxCell id="actor-member" value="MEMBER&lt;br&gt;&lt;font style=&quot;font-size:11px;font-family:Inter;color:#0B0B0D&quot;&gt;signed in&lt;/font&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#C8F94E;strokeColor=#C8F94E;fontColor=#0B0B0D;fontFamily=Anton;fontSize=18;shadow=0;" vertex="1" parent="1"><mxGeometry x="70" y="195" width="120" height="170" as="geometry"/></mxCell>
-                <mxCell id="actor-admin" value="ADMIN&lt;br&gt;&lt;font style=&quot;font-size:11px;font-family:Inter;color:#E1E4EA&quot;&gt;staff role&lt;/font&gt;" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=18;shadow=0;" vertex="1" parent="1"><mxGeometry x="70" y="565" width="120" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-discover" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="220" y="195" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-discover-head" value="DISCOVER" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="220" y="195" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="m-discover-route" value="/ · welcome.tsx" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="234" y="235" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="m-discover-body" value="Landing · programs&lt;br&gt;Pricing · trainers · CTA&lt;br&gt;Public — no auth needed" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="234" y="259" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="m-auth" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="524" y="195" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-auth-head" value="AUTHENTICATE" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="524" y="195" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="m-auth-route" value="Fortify · pages/auth/*" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="538" y="235" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="m-auth-body" value="Register · log in&lt;br&gt;Password · passkey · 2FA&lt;br&gt;Verify email · reset link" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="538" y="259" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="m-book" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="828" y="195" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-book-head" value="BOOK A CLASS" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="828" y="195" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="m-book-route" value="booking.html" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="842" y="235" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="m-book-body" value="Filter type · level · time&lt;br&gt;Book a session&lt;br&gt;Full class → waitlist" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="842" y="259" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="m-train" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="1132" y="195" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-train-head" value="TRAIN &amp; TRACK" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="1132" y="195" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="m-train-route" value="dashboard.tsx" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1146" y="235" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="m-train-body" value="Streak · calories · PRs&lt;br&gt;Weekly activity · history&lt;br&gt;Check in · goals · badges" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="1146" y="259" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="m-manage" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="1436" y="195" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="m-manage-head" value="MANAGE ACCOUNT" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="1436" y="195" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="m-manage-route" value="/settings/*" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1450" y="235" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="m-manage-body" value="Profile · appearance&lt;br&gt;Password · passkeys · 2FA&lt;br&gt;Membership plan" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="1450" y="259" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="a-overview" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="220" y="565" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="a-overview-head" value="CLUB OVERVIEW" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="220" y="565" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="a-overview-route" value="admin.html" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="234" y="605" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="a-overview-body" value="Total members · active now&lt;br&gt;New this month · churn&lt;br&gt;Today's occupancy" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="234" y="629" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="a-members" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="524" y="565" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="a-members-head" value="MEMBERS" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="524" y="565" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="a-members-route" value="admin.html table" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="538" y="605" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="a-members-body" value="Search · filter by plan&lt;br&gt;Status · joined · last visit&lt;br&gt;Actions: edit · suspend" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="538" y="629" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="a-schedule" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="828" y="565" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="a-schedule-head" value="SCHEDULE" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="828" y="565" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="a-schedule-route" value="class + session CRUD" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="842" y="605" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="a-schedule-body" value="Class catalogue · times&lt;br&gt;Capacity · coach assignment&lt;br&gt;Waitlist auto-fill" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="842" y="629" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="a-revenue" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="1132" y="565" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="a-revenue-head" value="REVENUE &amp; PLANS" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="1132" y="565" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="a-revenue-route" value="plans · memberships" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1146" y="605" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="a-revenue-body" value="MRR chart · plan mix&lt;br&gt;Starter · Pro · Elite&lt;br&gt;Invoices · refunds" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="1146" y="629" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="a-settings" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" vertex="1" parent="1"><mxGeometry x="1436" y="565" width="260" height="170" as="geometry"/></mxCell>
-                <mxCell id="a-settings-head" value="CLUB SETTINGS" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="1436" y="565" width="260" height="34" as="geometry"/></mxCell>
-                <mxCell id="a-settings-route" value="roles · notifications" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1450" y="605" width="232" height="18" as="geometry"/></mxCell>
-                <mxCell id="a-settings-body" value="Roles · staff access&lt;br&gt;Notifications · gym rules&lt;br&gt;Locations · equipment" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="1450" y="629" width="232" height="100" as="geometry"/></mxCell>
-                <mxCell id="l-presentation" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="70" y="930" width="390" height="230" as="geometry"/></mxCell>
-                <mxCell id="l-presentation-head" value="PRESENTATION" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="70" y="930" width="390" height="34" as="geometry"/></mxCell>
-                <mxCell id="l-presentation-route" value="resources/js/pages · layouts" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="84" y="970" width="362" height="18" as="geometry"/></mxCell>
-                <mxCell id="l-presentation-body" value="Inertia v3 · React 19 · Vite&lt;br&gt;Landing · dashboard · auth · settings&lt;br&gt;shadcn primitives under .ironhaus&lt;br&gt;Wayfinder typed routes for links" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="84" y="994" width="362" height="150" as="geometry"/></mxCell>
-                <mxCell id="l-http" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="516" y="930" width="390" height="230" as="geometry"/></mxCell>
-                <mxCell id="l-http-head" value="HTTP BOUNDARY" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="516" y="930" width="390" height="34" as="geometry"/></mxCell>
-                <mxCell id="l-http-route" value="routes/*.php · app/Http" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="530" y="970" width="362" height="18" as="geometry"/></mxCell>
-                <mxCell id="l-http-body" value="ProfileController · SecurityController&lt;br&gt;Middleware: auth · verified ·&lt;br&gt;RequirePassword · throttle:6,1&lt;br&gt;Gate: admin role + policies — to build" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="530" y="994" width="362" height="150" as="geometry"/></mxCell>
-                <mxCell id="l-domain" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="962" y="930" width="390" height="230" as="geometry"/></mxCell>
-                <mxCell id="l-domain-head" value="DOMAIN" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="962" y="930" width="390" height="34" as="geometry"/></mxCell>
-                <mxCell id="l-domain-route" value="Fortify · Eloquent" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="976" y="970" width="362" height="18" as="geometry"/></mxCell>
-                <mxCell id="l-domain-body" value="User · Passkey models exist&lt;br&gt;Fortify: login, passkeys, 2FA,&lt;br&gt;email verify, password reset&lt;br&gt;To build: Booking · Membership ·&lt;br&gt;CheckIn · Waitlist services" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="976" y="994" width="362" height="150" as="geometry"/></mxCell>
-                <mxCell id="l-data" value="" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" vertex="1" parent="1"><mxGeometry x="1408" y="930" width="390" height="230" as="geometry"/></mxCell>
-                <mxCell id="l-data-head" value="DATA · QUEUE · CACHE" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" vertex="1" parent="1"><mxGeometry x="1408" y="930" width="390" height="34" as="geometry"/></mxCell>
-                <mxCell id="l-data-route" value="database/database.sqlite" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1422" y="970" width="362" height="18" as="geometry"/></mxCell>
-                <mxCell id="l-data-body" value="Now: users · passkeys · sessions ·&lt;br&gt;password_reset_tokens · cache · jobs&lt;br&gt;Proposed: plans · memberships ·&lt;br&gt;classes · class_sessions · bookings ·&lt;br&gt;check_ins&lt;br&gt;Queue: class reminders · waitlist jobs" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" vertex="1" parent="1"><mxGeometry x="1422" y="994" width="362" height="150" as="geometry"/></mxCell>
-                <mxCell id="mlink0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="m-discover" target="m-auth"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="alink0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="a-overview" target="a-members"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="clink0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="l-presentation" target="l-http"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="mlink1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="m-auth" target="m-book"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="alink1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="a-members" target="a-schedule"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="clink1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="l-http" target="l-domain"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="mlink2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="m-book" target="m-train"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="alink2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="a-schedule" target="a-revenue"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="clink2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="l-domain" target="l-data"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="mlink3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="m-train" target="m-manage"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="alink3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="a-revenue" target="a-settings"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="side-member" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=0;exitY=0.5;entryX=0;entryY=0.5" edge="1" parent="1" source="m-discover" target="l-presentation"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="16" y="280"/><mxPoint x="16" y="960"/></Array></mxGeometry></mxCell>
-                <mxCell id="side-admin" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=1;entryY=0.5" edge="1" parent="1" source="a-settings" target="l-data"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1806" y="650"/><mxPoint x="1806" y="960"/></Array></mxGeometry></mxCell>
-                <mxCell id="down-admin" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=0.5;exitY=1;entryX=0.72;entryY=0" edge="1" parent="1" source="a-overview" target="l-presentation"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="cross-book" value="one booked seat = one open spot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;dashed=1;dashPattern=6 4;strokeColor=#5C6472;strokeWidth=2;startArrow=classic;startFill=0;endArrow=classic;endFill=0;fontSize=10;fontFamily=Inter;fontColor=#5C6472;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0" edge="1" parent="1" source="m-book" target="a-schedule"><mxGeometry relative="1" as="geometry"/></mxCell>
-                <mxCell id="cross-plan" value="plan gates booking rights" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;dashed=1;dashPattern=6 4;strokeColor=#5C6472;strokeWidth=2;startArrow=classic;startFill=0;endArrow=classic;endFill=0;fontSize=10;fontFamily=Inter;fontColor=#5C6472;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0" edge="1" parent="1" source="m-manage" target="a-revenue"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1566" y="442"/><mxPoint x="1262" y="442"/></Array></mxGeometry></mxCell>
-                <mxCell id="legend" value="solid ink header + solid border = shipped in code today   ·   grey header + dashed border = the booking / member-admin functionality still to build   ·   schema tables in database/database.drawio" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;verticalAlign=middle;align=left;spacing=20;fontFamily=Inter;fontSize=11;fontColor=#5C6472;shadow=0;" vertex="1" parent="1"><mxGeometry x="40" y="1240" width="1790" height="56" as="geometry"/></mxCell>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Anton;fontSize=28;fontColor=#0B0B0D;" value="gym · system design — member &amp; admin functionality" vertex="1">
+                    <mxGeometry height="40" width="960" x="40" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=12;fontColor=#5C6472;" value="Laravel 13 · Inertia v3 · Fortify · SQLite — the Ironhaus screens (design.fig) mapped onto the app that exists today" vertex="1">
+                    <mxGeometry height="22" width="1120" x="42" y="76" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-member" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" value="MEMBER JOURNEY" vertex="1">
+                    <mxGeometry height="330" width="1790" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-admin" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" value="ADMIN OPERATIONS" vertex="1">
+                    <mxGeometry height="330" width="1790" x="40" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-core" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#F4F5F7;strokeColor=none;verticalAlign=top;align=left;spacing=20;spacingTop=14;fontFamily=Anton;fontSize=14;fontColor=#5C6472;shadow=0;" value="APPLICATION CORE — SHARED BY BOTH" vertex="1">
+                    <mxGeometry height="330" width="1790" x="40" y="880" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor-member" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#C8F94E;strokeColor=#C8F94E;fontColor=#0B0B0D;fontFamily=Anton;fontSize=18;shadow=0;" value="MEMBER&lt;br&gt;&lt;font style=&quot;font-size:11px;font-family:Inter;color:#0B0B0D&quot;&gt;signed in&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="170" width="120" x="70" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor-admin" parent="1" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=18;shadow=0;" value="ADMIN&lt;br&gt;&lt;font style=&quot;font-size:11px;font-family:Inter;color:#E1E4EA&quot;&gt;staff role&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="170" width="120" x="70" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-discover" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="220" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-discover-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="DISCOVER" vertex="1">
+                    <mxGeometry height="34" width="260" x="220" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-discover-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="/ · welcome.tsx" vertex="1">
+                    <mxGeometry height="18" width="232" x="234" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-discover-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Landing · programs&lt;br&gt;Pricing · trainers · CTA&lt;br&gt;Public — no auth needed" vertex="1">
+                    <mxGeometry height="100" width="232" x="234" y="259" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-auth" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="524" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-auth-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="AUTHENTICATE" vertex="1">
+                    <mxGeometry height="34" width="260" x="524" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-auth-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="Fortify · pages/auth/*" vertex="1">
+                    <mxGeometry height="18" width="232" x="538" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-auth-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Register · log in&lt;br&gt;Password · passkey · 2FA&lt;br&gt;Verify email · reset link" vertex="1">
+                    <mxGeometry height="100" width="232" x="538" y="259" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-book" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="828" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-book-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="BOOK A CLASS" vertex="1">
+                    <mxGeometry height="34" width="260" x="828" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-book-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="booking.html" vertex="1">
+                    <mxGeometry height="18" width="232" x="842" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-book-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Filter type · level · time&lt;br&gt;Book a session&lt;br&gt;Full class → waitlist" vertex="1">
+                    <mxGeometry height="100" width="232" x="842" y="259" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-train" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="1132" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-train-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="TRAIN &amp; TRACK" vertex="1">
+                    <mxGeometry height="34" width="260" x="1132" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-train-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="dashboard.tsx" vertex="1">
+                    <mxGeometry height="18" width="232" x="1146" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-train-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Streak · calories · PRs&lt;br&gt;Weekly activity · history&lt;br&gt;Check in · goals · badges" vertex="1">
+                    <mxGeometry height="100" width="232" x="1146" y="259" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-manage" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="1436" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-manage-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="MANAGE ACCOUNT" vertex="1">
+                    <mxGeometry height="34" width="260" x="1436" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-manage-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="/settings/*" vertex="1">
+                    <mxGeometry height="18" width="232" x="1450" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="m-manage-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Profile · appearance&lt;br&gt;Password · passkeys · 2FA&lt;br&gt;Membership plan" vertex="1">
+                    <mxGeometry height="100" width="232" x="1450" y="259" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-overview" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="220" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-overview-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="CLUB OVERVIEW" vertex="1">
+                    <mxGeometry height="34" width="260" x="220" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-overview-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="admin.html" vertex="1">
+                    <mxGeometry height="18" width="232" x="234" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-overview-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Total members · active now&lt;br&gt;New this month · churn&lt;br&gt;Today&#39;s occupancy" vertex="1">
+                    <mxGeometry height="100" width="232" x="234" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-members" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="524" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-members-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="MEMBERS" vertex="1">
+                    <mxGeometry height="34" width="260" x="524" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-members-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="admin.html table" vertex="1">
+                    <mxGeometry height="18" width="232" x="538" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-members-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Search · filter by plan&lt;br&gt;Status · joined · last visit&lt;br&gt;Actions: edit · suspend" vertex="1">
+                    <mxGeometry height="100" width="232" x="538" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-schedule" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="828" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-schedule-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="SCHEDULE" vertex="1">
+                    <mxGeometry height="34" width="260" x="828" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-schedule-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="class + session CRUD" vertex="1">
+                    <mxGeometry height="18" width="232" x="842" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-schedule-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Class catalogue · times&lt;br&gt;Capacity · coach assignment&lt;br&gt;Waitlist auto-fill" vertex="1">
+                    <mxGeometry height="100" width="232" x="842" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-revenue" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="1132" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-revenue-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="REVENUE &amp; PLANS" vertex="1">
+                    <mxGeometry height="34" width="260" x="1132" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-revenue-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="plans · memberships" vertex="1">
+                    <mxGeometry height="18" width="232" x="1146" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-revenue-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="MRR chart · plan mix&lt;br&gt;Starter · Pro · Elite&lt;br&gt;Invoices · refunds" vertex="1">
+                    <mxGeometry height="100" width="232" x="1146" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-settings" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#5C6472;strokeWidth=1;dashed=1;dashPattern=6 4;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="170" width="260" x="1436" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-settings-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#ECEEF2;strokeColor=#ECEEF2;fontColor=#0B0B0D;fontFamily=Anton;fontSize=15;shadow=0;" value="CLUB SETTINGS" vertex="1">
+                    <mxGeometry height="34" width="260" x="1436" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-settings-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="roles · notifications" vertex="1">
+                    <mxGeometry height="18" width="232" x="1450" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="a-settings-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Roles · staff access&lt;br&gt;Notifications · gym rules&lt;br&gt;Locations · equipment" vertex="1">
+                    <mxGeometry height="100" width="232" x="1450" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-presentation" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="230" width="390" x="70" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-presentation-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="PRESENTATION" vertex="1">
+                    <mxGeometry height="34" width="390" x="70" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-presentation-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="resources/js/pages · layouts" vertex="1">
+                    <mxGeometry height="18" width="362" x="84" y="970" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-presentation-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Inertia v3 · React 19 · Vite&lt;br&gt;Landing · dashboard · auth · settings&lt;br&gt;shadcn primitives under .ironhaus&lt;br&gt;Wayfinder typed routes for links" vertex="1">
+                    <mxGeometry height="150" width="362" x="84" y="994" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-http" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="230" width="390" x="516" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-http-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="HTTP BOUNDARY" vertex="1">
+                    <mxGeometry height="34" width="390" x="516" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-http-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="routes/*.php · app/Http" vertex="1">
+                    <mxGeometry height="18" width="362" x="530" y="970" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-http-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="ProfileController · SecurityController&lt;br&gt;Middleware: auth · verified ·&lt;br&gt;RequirePassword · throttle:6,1&lt;br&gt;Gate: admin role + policies — to build" vertex="1">
+                    <mxGeometry height="150" width="362" x="530" y="994" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-domain" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="230" width="390" x="962" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-domain-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="DOMAIN" vertex="1">
+                    <mxGeometry height="34" width="390" x="962" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-domain-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="Fortify · Eloquent" vertex="1">
+                    <mxGeometry height="18" width="362" x="976" y="970" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-domain-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="User · Passkey models exist&lt;br&gt;Fortify: login, passkeys, 2FA,&lt;br&gt;email verify, password reset&lt;br&gt;To build: Booking · Membership ·&lt;br&gt;CheckIn · Waitlist services" vertex="1">
+                    <mxGeometry height="150" width="362" x="976" y="994" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-data" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;shadow=0;" value="" vertex="1">
+                    <mxGeometry height="230" width="390" x="1408" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-data-head" parent="1" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;verticalAlign=middle;align=left;spacingLeft=14;fillColor=#0B0B0D;strokeColor=#0B0B0D;fontColor=#C8F94E;fontFamily=Anton;fontSize=15;shadow=0;" value="DATA · QUEUE · CACHE" vertex="1">
+                    <mxGeometry height="34" width="390" x="1408" y="930" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-data-route" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Courier New;fontSize=10;fontColor=#5C6472;whiteSpace=wrap;" value="database/database.sqlite" vertex="1">
+                    <mxGeometry height="18" width="362" x="1422" y="970" as="geometry"/>
+                </mxCell>
+                <mxCell id="l-data-body" parent="1" style="text;html=1;align=left;verticalAlign=top;fontFamily=Inter;fontSize=11;fontColor=#16171B;whiteSpace=wrap;spacing=0;" value="Now: users · passkeys · sessions ·&lt;br&gt;password_reset_tokens · cache · jobs&lt;br&gt;Proposed: plans · memberships ·&lt;br&gt;classes · class_sessions · bookings ·&lt;br&gt;check_ins&lt;br&gt;Queue: class reminders · waitlist jobs" vertex="1">
+                    <mxGeometry height="150" width="362" x="1422" y="994" as="geometry"/>
+                </mxCell>
+                <mxCell id="mlink0" edge="1" parent="1" source="m-discover" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="m-auth" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="alink0" edge="1" parent="1" source="a-overview" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="a-members" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="clink0" edge="1" parent="1" source="l-presentation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="l-http" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mlink1" edge="1" parent="1" source="m-auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="m-book" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="alink1" edge="1" parent="1" source="a-members" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="a-schedule" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="clink1" edge="1" parent="1" source="l-http" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="l-domain" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mlink2" edge="1" parent="1" source="m-book" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="m-train" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="alink2" edge="1" parent="1" source="a-schedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="a-revenue" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="clink2" edge="1" parent="1" source="l-domain" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="l-data" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mlink3" edge="1" parent="1" source="m-train" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="m-manage" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="alink3" edge="1" parent="1" source="a-revenue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=0;entryY=0.5" target="a-settings" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="side-member" edge="1" parent="1" source="m-discover" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=0;exitY=0.5;entryX=0;entryY=0.5" target="l-presentation" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="16" y="280"/>
+                            <mxPoint x="16" y="960"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="side-admin" edge="1" parent="1" source="a-settings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=1;exitY=0.5;entryX=1;entryY=0.5" target="l-data" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1806" y="650"/>
+                            <mxPoint x="1806" y="960"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="down-admin" edge="1" parent="1" source="a-overview" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;strokeColor=#0B0B0D;strokeWidth=2;endArrow=block;endFill=1;startArrow=none;fontSize=10;fontFamily=Inter;fontColor=#16171B;exitX=0.5;exitY=1;entryX=0.72;entryY=0" target="l-presentation" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cross-book" edge="1" parent="1" source="m-book" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;dashed=1;dashPattern=6 4;strokeColor=#5C6472;strokeWidth=2;startArrow=classic;startFill=0;endArrow=classic;endFill=0;fontSize=10;fontFamily=Inter;fontColor=#5C6472;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0" target="a-schedule" value="one booked seat = one open spot">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cross-plan" edge="1" parent="1" source="m-manage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;dashed=1;dashPattern=6 4;strokeColor=#5C6472;strokeWidth=2;startArrow=classic;startFill=0;endArrow=classic;endFill=0;fontSize=10;fontFamily=Inter;fontColor=#5C6472;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0" target="a-revenue" value="plan gates booking rights">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1566" y="442"/>
+                            <mxPoint x="1262" y="442"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="legend" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#E1E4EA;strokeWidth=1;verticalAlign=middle;align=left;spacing=20;fontFamily=Inter;fontSize=11;fontColor=#5C6472;shadow=0;" value="solid ink header + solid border = shipped in code today   ·   grey header + dashed border = the booking / member-admin functionality still to build   ·   schema tables in database/database.drawio" vertex="1">
+                    <mxGeometry height="56" width="1790" x="40" y="1240" as="geometry"/>
+                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
