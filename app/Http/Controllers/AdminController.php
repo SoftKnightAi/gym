@@ -4,7 +4,10 @@ namespace App\Http\Controllers;
 
 use App\Models\Membership;
 use App\Models\Payment;
+use App\Models\Plan;
 use App\Models\User;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
 use Inertia\Inertia;
 use Inertia\Response;
@@ -23,7 +26,53 @@ class AdminController extends Controller
             'members' => $this->members(),
             'revenue' => $this->revenue(),
             'attentionItems' => $this->attentionItems(),
+            'plans' => Plan::query()->where('is_active', true)->orderBy('sort_order')->get(['id', 'name', 'slug', 'price', 'currency']),
         ]);
+    }
+
+    /**
+     * Enrol a new member and create their subscription.
+     */
+    public function store(Request $request): RedirectResponse
+    {
+        $validated = $request->validate([
+            'name' => ['required', 'string', 'max:255'],
+            'email' => ['required', 'email', 'max:255', 'unique:users,email'],
+            'plan' => ['required', 'string', 'exists:plans,slug'],
+            'status' => ['required', 'string', 'in:active,trial,expired'],
+        ]);
+
+        $user = User::create([
+            'name' => $validated['name'],
+            'email' => $validated['email'],
+            'password' => bcrypt('password'),
+            'role' => 'member',
+            'email_verified_at' => now(),
+        ]);
+
+        $plan = Plan::query()->where('slug', $validated['plan'])->first();
+
+        $startsOn = Carbon::now();
+        $isExpired = $validated['status'] === 'expired';
+
+        Membership::create([
+            'user_id' => $user->id,
+            'plan_id' => $plan->id,
+            'status' => $validated['status'],
+            'price' => $plan->price,
+            'currency' => $plan->currency,
+            'starts_on' => $startsOn,
+            'renews_on' => $isExpired ? null : $startsOn->copy()->addDays(7),
+            'ends_on' => $isExpired ? $startsOn->copy()->subDays(34) : null,
+            'auto_renew' => ! $isExpired,
+        ]);
+
+        Inertia::flash('toast', [
+            'type' => 'success',
+            'message' => 'Member added successfully.',
+        ]);
+
+        return to_route('admin');
     }
 
     /**

@@ -5,9 +5,11 @@ import { styles } from './data';
 export default function MembersToolbar({
     query,
     onQueryChange,
+    onAddMember,
 }: {
     query: string;
     onQueryChange: (query: string) => void;
+    onAddMember: () => void;
 }) {
     return (
         <div className="flex flex-wrap items-end justify-between gap-6">
@@ -31,7 +33,11 @@ export default function MembersToolbar({
                         className="w-56 rounded-xl border border-line bg-surface py-2.5 pr-4 pl-10 text-sm outline-none placeholder:text-ash focus:border-volt"
                     />
                 </label>
-                <button type="button" className={styles.primaryButton}>
+                <button
+                    type="button"
+                    onClick={onAddMember}
+                    className={styles.primaryButton}
+                >
                     <PlusIcon className="size-4" />
                     Add Member
                 </button>

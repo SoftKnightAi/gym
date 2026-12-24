@@ -40,6 +40,14 @@ export type Revenue = {
     bars: number[];
 };
 
+export type Plan = {
+    id: string;
+    name: string;
+    slug: string;
+    price: number;
+    currency: string;
+};
+
 export const description =
     'Admin dashboard for managing Ironhaus gym members, plans, classes, equipment and reports.';
 

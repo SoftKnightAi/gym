@@ -12,6 +12,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('dashboard', DashboardController::class)->name('dashboard');
     Route::get('booking', BookingController::class)->name('booking');
     Route::get('admin', AdminController::class)->name('admin');
+    Route::post('admin/members', [AdminController::class, 'store'])->name('admin.members.store');
 });
 
 require __DIR__.'/settings.php';
