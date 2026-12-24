@@ -1,6 +1,6 @@
-import { goals, styles } from './data';
+import { type Goal, styles } from './data';
 
-export default function GoalsPanel() {
+export default function GoalsPanel({ goals }: { goals: Goal[] }) {
     return (
         <section className={`p-5 ${styles.card}`}>
             <h2 className={styles.panelTitle}>Goals</h2>

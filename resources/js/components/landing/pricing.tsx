@@ -1,9 +1,9 @@
 import { useJoinHref } from '@/hooks/use-join-href';
-import { plans, styles } from './data';
+import { styles, type Plan } from './data';
 import PlanCard from './plan-card';
 import SectionHeading from './section-heading';
 
-export default function Pricing() {
+export default function Pricing({ plans }: { plans: Plan[] }) {
     const joinHref = useJoinHref();
 
     return (

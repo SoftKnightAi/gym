@@ -1,8 +1,12 @@
-import { styles, testimonials } from './data';
+import { styles, type Testimonial } from './data';
 import { StarIcon } from './icons';
 import SectionHeading from './section-heading';
 
-export default function Testimonials() {
+export default function Testimonials({
+    testimonials,
+}: {
+    testimonials: Testimonial[];
+}) {
     return (
         <section className={styles.section}>
             <SectionHeading

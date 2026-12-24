@@ -1,7 +1,7 @@
 import { DumbbellIcon } from '@/components/landing/icons';
-import { styles, workouts } from './data';
+import { styles, type Workout } from './data';
 
-export default function RecentWorkouts() {
+export default function RecentWorkouts({ workouts }: { workouts: Workout[] }) {
     return (
         <section className={`p-6 ${styles.card}`}>
             <h2 className={styles.panelTitle}>Recent Workouts</h2>

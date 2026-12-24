@@ -1,8 +1,22 @@
 import { Link } from '@inertiajs/react';
 import { home } from '@/routes';
-import { membership, styles } from './data';
+import { styles } from './data';
 
-export default function MembershipPanel() {
+type Membership = {
+    plan: string;
+    renews: string;
+    detail: string;
+};
+
+export default function MembershipPanel({
+    membership,
+}: {
+    membership: Membership | null;
+}) {
+    if (membership === null) {
+        return null;
+    }
+
     return (
         <section className={`p-5 ${styles.card}`}>
             <div className="flex items-center justify-between">

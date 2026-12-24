@@ -1,6 +1,8 @@
-import { streak } from './data';
-
-export default function StreakPanel() {
+export default function StreakPanel({
+    streak,
+}: {
+    streak: { days: number; note: string };
+}) {
     return (
         <section className="rounded-2xl bg-volt p-6">
             <p className="text-xs font-bold tracking-[0.18em] text-ink/70 uppercase">

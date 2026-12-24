@@ -1,17 +1,33 @@
-import { Head } from '@inertiajs/react';
+import { Head, usePage } from '@inertiajs/react';
 import { useMemo, useState } from 'react';
 import BookingHeader from '@/components/booking/booking-header';
-import type { CategoryKey, TimeBand } from '@/components/booking/data';
-import { days, description, sessions } from '@/components/booking/data';
+import type {
+    BookingDay,
+    CategoryKey,
+    ClassSession,
+    TimeBand,
+    UpcomingBooking,
+} from '@/components/booking/data';
+import { description } from '@/components/booking/data';
 import ClassFilters from '@/components/booking/class-filters';
 import ClassList from '@/components/booking/class-list';
 import DayStrip from '@/components/booking/day-strip';
 import StreakPanel from '@/components/booking/streak-panel';
 import UpcomingPanel from '@/components/booking/upcoming-panel';
 
+type BookingProps = {
+    days: BookingDay[];
+    sessions: ClassSession[];
+    upcomingBookings: UpcomingBooking[];
+    streak: { days: number; note: string };
+};
+
 export default function Booking() {
+    const { days, sessions, upcomingBookings, streak } =
+        usePage<BookingProps>().props;
+
     const [query, setQuery] = useState('');
-    const [activeDay, setActiveDay] = useState('24');
+    const [activeDay, setActiveDay] = useState(() => days[0]?.key);
     const [activeCategory, setActiveCategory] = useState<CategoryKey | null>(
         null,
     );
@@ -53,7 +69,7 @@ export default function Booking() {
 
             return true;
         });
-    }, [query, activeCategory, activeLevels, activeTimeBands]);
+    }, [query, sessions, activeCategory, activeLevels, activeTimeBands]);
 
     const toggleCategory = (category: CategoryKey) =>
         setActiveCategory((current) =>
@@ -96,6 +112,7 @@ export default function Booking() {
                         </div>
                         <DayStrip
                             activeDay={day.key}
+                            days={days}
                             onSelectDay={setActiveDay}
                         />
                     </div>
@@ -111,8 +128,8 @@ export default function Booking() {
                         />
                         <ClassList sessions={visibleSessions} />
                         <aside className="space-y-6 xl:col-start-3 xl:row-start-1">
-                            <UpcomingPanel />
-                            <StreakPanel />
+                            <UpcomingPanel upcomingBookings={upcomingBookings} />
+                            <StreakPanel streak={streak} />
                         </aside>
                     </div>
                 </main>

@@ -1,10 +1,10 @@
-import { kpis, styles } from './data';
+import { kpiIcons, styles, type Kpi } from './data';
 
-export default function KpiGrid() {
+export default function KpiGrid({ kpis }: { kpis: Kpi[] }) {
     return (
         <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {kpis.map((kpi) => {
-                const Icon = kpi.icon;
+                const Icon = kpiIcons[kpi.icon];
 
                 return (
                     <article key={kpi.id} className={`p-5 ${styles.card}`}>

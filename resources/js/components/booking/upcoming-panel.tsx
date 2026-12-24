@@ -1,6 +1,11 @@
-import { styles, upcomingBookings } from './data';
+import type { UpcomingBooking } from './data';
+import { styles } from './data';
 
-export default function UpcomingPanel() {
+export default function UpcomingPanel({
+    upcomingBookings,
+}: {
+    upcomingBookings: UpcomingBooking[];
+}) {
     return (
         <section className={`p-5 ${styles.card}`}>
             <h2 className="text-[15px] font-semibold">Your Upcoming</h2>

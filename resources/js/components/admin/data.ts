@@ -6,7 +6,6 @@ import {
     MembersIcon,
     NewMembersIcon,
     UpgradeIcon,
-    WrenchIcon,
 } from './icons';
 
 export type MemberStatus = 'active' | 'trial' | 'expired';
@@ -16,7 +15,7 @@ export type Kpi = {
     label: string;
     value: string;
     delta: string;
-    icon: ComponentType<IconProps>;
+    icon: string;
 };
 
 export type Member = {
@@ -32,110 +31,29 @@ export type Member = {
 export type AttentionItem = {
     id: string;
     label: string;
-    icon: ComponentType<IconProps>;
+    icon: string;
+};
+
+export type Revenue = {
+    total: string;
+    change: string;
+    bars: number[];
 };
 
 export const description =
     'Admin dashboard for managing Ironhaus gym members, plans, classes, equipment and reports.';
 
-export const kpis: Kpi[] = [
-    {
-        id: 'total-members',
-        label: 'Total members',
-        value: '1,284',
-        delta: '+96 new',
-        icon: MembersIcon,
-    },
-    {
-        id: 'active-now',
-        label: 'Active now',
-        value: '1,102',
-        delta: '85.8%',
-        icon: PulseIcon,
-    },
-    {
-        id: 'new-this-month',
-        label: 'New this month',
-        value: '96',
-        delta: '+12%',
-        icon: NewMembersIcon,
-    },
-    {
-        id: 'churn',
-        label: 'Churn',
-        value: '2.1%',
-        delta: '-0.4%',
-        icon: ChurnIcon,
-    },
-];
-
-export const members: Member[] = [
-    {
-        id: 'hesham-fawzy',
-        name: 'Hesham Fawzy',
-        email: 'hesham@ironhaus.fit',
-        plan: 'Pro',
-        status: 'active',
-        joined: 'Jan 2024',
-        lastVisit: 'Today',
-    },
-    {
-        id: 'amara-tunde',
-        name: 'Amara Tunde',
-        email: 'amara.t@mail.com',
-        plan: 'Elite',
-        status: 'active',
-        joined: 'Mar 2024',
-        lastVisit: 'Yesterday',
-    },
-    {
-        id: 'leo-martins',
-        name: 'Leo Martins',
-        email: 'leo.m@mail.com',
-        plan: 'Starter',
-        status: 'trial',
-        joined: 'Dec 2026',
-        lastVisit: '2 days ago',
-    },
-    {
-        id: 'jordan-pike',
-        name: 'Jordan Pike',
-        email: 'j.pike@mail.com',
-        plan: 'Pro',
-        status: 'expired',
-        joined: 'Aug 2023',
-        lastVisit: '34 days ago',
-    },
-    {
-        id: 'sofia-reyes',
-        name: 'Sofia Reyes',
-        email: 'sofia.r@mail.com',
-        plan: 'Elite',
-        status: 'active',
-        joined: 'Jun 2024',
-        lastVisit: 'Today',
-    },
-];
-
-export const revenue = {
-    total: '$48,290',
-    change: '+18%',
-    bars: [40, 55, 48, 68, 60, 78, 100],
+export const kpiIcons: Record<string, ComponentType<IconProps>> = {
+    members: MembersIcon,
+    pulse: PulseIcon,
+    new: NewMembersIcon,
+    churn: ChurnIcon,
 };
 
-export const attentionItems: AttentionItem[] = [
-    {
-        id: 'trials',
-        label: '8 trials expiring this week',
-        icon: ClockIcon,
-    },
-    {
-        id: 'service',
-        label: '2 machines flagged for service',
-        icon: WrenchIcon,
-    },
-    { id: 'lapsed', label: '3 memberships lapsed', icon: UpgradeIcon },
-];
+export const attentionIcons: Record<string, ComponentType<IconProps>> = {
+    clock: ClockIcon,
+    upgrade: UpgradeIcon,
+};
 
 export const statusStyles: Record<
     MemberStatus,

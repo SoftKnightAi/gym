@@ -1,10 +1,12 @@
-import { days } from './data';
+import type { BookingDay } from './data';
 
 export default function DayStrip({
     activeDay,
+    days,
     onSelectDay,
 }: {
     activeDay: string;
+    days: BookingDay[];
     onSelectDay: (day: string) => void;
 }) {
     return (

@@ -1,7 +1,13 @@
 import { useMemberClock } from '@/hooks/use-member-clock';
-import { activity, peakMinutes, styles } from './data';
+import { type ActivityDay, styles } from './data';
 
-export default function WeeklyActivity() {
+export default function WeeklyActivity({
+    activity,
+    peakMinutes,
+}: {
+    activity: ActivityDay[];
+    peakMinutes: number;
+}) {
     const { todayIndex } = useMemberClock();
 
     return (
@@ -28,7 +34,7 @@ export default function WeeklyActivity() {
                                 index === todayIndex ? 'bg-volt' : 'bg-elevated'
                             }`}
                             style={{
-                                height: `${Math.round((day.minutes / peakMinutes) * 100)}%`,
+                                height: `${Math.round((day.minutes / (peakMinutes || 1)) * 100)}%`,
                             }}
                         />
                         <span className="text-center text-xs text-ash">

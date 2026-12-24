@@ -1,12 +1,16 @@
-import { attentionItems, styles } from './data';
+import { attentionIcons, styles, type AttentionItem } from './data';
 
-export default function AttentionPanel() {
+export default function AttentionPanel({
+    items,
+}: {
+    items: AttentionItem[];
+}) {
     return (
         <section className={`p-5 ${styles.card}`}>
             <h2 className="text-[15px] font-semibold">Needs Attention</h2>
             <ul className="mt-5 space-y-4 text-sm">
-                {attentionItems.map((item) => {
-                    const Icon = item.icon;
+                {items.map((item) => {
+                    const Icon = attentionIcons[item.icon];
 
                     return (
                         <li key={item.id} className="flex items-center gap-3">

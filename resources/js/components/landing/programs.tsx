@@ -7,7 +7,7 @@ import {
     HeartIcon,
     PulseIcon,
 } from './icons';
-import { programs, styles } from './data';
+import { styles, type Program } from './data';
 import SectionHeading from './section-heading';
 
 const programIcons = {
@@ -17,7 +17,7 @@ const programIcons = {
     heart: HeartIcon,
 };
 
-export default function Programs() {
+export default function Programs({ programs }: { programs: Program[] }) {
     const joinHref = useJoinHref();
 
     return (

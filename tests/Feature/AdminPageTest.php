@@ -15,8 +15,16 @@ test('members with an unverified email are sent to verification', function () {
         ->assertRedirect(route('verification.notice'));
 });
 
-test('verified members see the admin screen', function () {
+test('ordinary members are denied the staff console', function () {
     $user = User::factory()->create();
+
+    $this->actingAs($user)
+        ->get(route('admin'))
+        ->assertForbidden();
+});
+
+test('staff see the admin screen', function () {
+    $user = User::factory()->staff()->create();
 
     $this->actingAs($user)
         ->get(route('admin'))

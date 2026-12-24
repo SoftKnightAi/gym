@@ -1,10 +1,10 @@
 import { Link } from '@inertiajs/react';
 import { useJoinHref } from '@/hooks/use-join-href';
 import { ArrowRightIcon, InstagramIcon } from './icons';
-import { styles, trainers } from './data';
+import { styles, type Trainer } from './data';
 import SectionHeading from './section-heading';
 
-export default function Trainers() {
+export default function Trainers({ trainers }: { trainers: Trainer[] }) {
     const joinHref = useJoinHref();
 
     return (

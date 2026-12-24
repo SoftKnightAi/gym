@@ -1,14 +1,29 @@
-import { Head } from '@inertiajs/react';
+import { Head, usePage } from '@inertiajs/react';
 import AdminSidebar from '@/components/admin/admin-sidebar';
 import AttentionPanel from '@/components/admin/attention-panel';
 import KpiGrid from '@/components/admin/kpi-grid';
 import MembersTable from '@/components/admin/members-table';
 import MembersToolbar from '@/components/admin/members-toolbar';
-import { description, members } from '@/components/admin/data';
+import {
+    description,
+    type AttentionItem,
+    type Kpi,
+    type Member,
+    type Revenue,
+} from '@/components/admin/data';
 import RevenuePanel from '@/components/admin/revenue-panel';
 import { useMemo, useState } from 'react';
 
+type AdminProps = {
+    kpis: Kpi[];
+    members: Member[];
+    revenue: Revenue;
+    attentionItems: AttentionItem[];
+};
+
 export default function Admin() {
+    const { kpis, members, revenue, attentionItems } =
+        usePage<AdminProps>().props;
     const [query, setQuery] = useState('');
 
     const visibleMembers = useMemo(() => {
@@ -23,7 +38,7 @@ export default function Admin() {
                 .toLowerCase()
                 .includes(needle),
         );
-    }, [query]);
+    }, [query, members]);
 
     return (
         <>
@@ -36,13 +51,13 @@ export default function Admin() {
 
                 <main className="min-w-0 flex-1 px-6 py-8 lg:px-10">
                     <MembersToolbar query={query} onQueryChange={setQuery} />
-                    <KpiGrid />
+                    <KpiGrid kpis={kpis} />
 
                     <div className="mt-6 grid gap-6 xl:grid-cols-[minmax(0,1fr)_320px]">
                         <MembersTable members={visibleMembers} query={query} />
                         <aside className="space-y-6">
-                            <RevenuePanel />
-                            <AttentionPanel />
+                            <RevenuePanel revenue={revenue} />
+                            <AttentionPanel items={attentionItems} />
                         </aside>
                     </div>
                 </main>

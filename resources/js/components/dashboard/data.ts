@@ -12,7 +12,7 @@ export type Kpi = {
     label: string;
     value: string;
     note: string;
-    icon: ComponentType<IconProps>;
+    icon: string;
 };
 
 export type ActivityDay = {
@@ -37,92 +37,12 @@ export type Goal = {
 export const description =
     'Track your workouts, streak, weekly activity, goals and membership at Ironhaus Fitness.';
 
-export const activity: ActivityDay[] = [
-    { label: 'M', minutes: 33 },
-    { label: 'T', minutes: 45 },
-    { label: 'W', minutes: 24 },
-    { label: 'T', minutes: 60 },
-    { label: 'F', minutes: 39 },
-    { label: 'S', minutes: 15 },
-    { label: 'S', minutes: 24 },
-];
-
-const activeMinutes = activity.reduce((total, day) => total + day.minutes, 0);
-
-export const kpis: Kpi[] = [
-    {
-        id: 'workouts',
-        label: 'Workouts',
-        value: '5',
-        note: '+2 vs last wk',
-        icon: DumbbellIcon,
-    },
-    {
-        id: 'streak',
-        label: 'Streak',
-        value: '12',
-        note: 'days',
-        icon: FlameIcon,
-    },
-    {
-        id: 'active-min',
-        label: 'Active min',
-        value: String(activeMinutes),
-        note: 'this week',
-        icon: ClockIcon,
-    },
-    {
-        id: 'calories',
-        label: 'Calories',
-        value: '3.2k',
-        note: 'burned',
-        icon: PulseIcon,
-    },
-];
-
-export const peakMinutes = Math.max(...activity.map((day) => day.minutes));
-
-export const nextSession = {
-    eyebrow: 'Next session · Today 17:30',
-    title: 'Power Hour',
-    detail: 'with Marcus Vale · 45 min · Level 2',
+export const kpiIcons: Record<string, ComponentType<IconProps>> = {
+    dumbbell: DumbbellIcon,
+    flame: FlameIcon,
+    clock: ClockIcon,
+    pulse: PulseIcon,
 };
-
-export const workouts: Workout[] = [
-    {
-        id: 'upper-power',
-        title: 'Upper Power',
-        dayLabel: 'Mon · Dec 22',
-        durationMinutes: 55,
-        metric: '8,420 kg',
-    },
-    {
-        id: 'hiit-circuit',
-        title: 'HIIT Circuit',
-        dayLabel: 'Sat · Dec 20',
-        durationMinutes: 30,
-        metric: '410 kcal',
-    },
-    {
-        id: 'deadlift-pr',
-        title: 'Deadlift PR',
-        dayLabel: 'Thu · Dec 18',
-        durationMinutes: 48,
-        metric: '180 kg',
-    },
-];
-
-export const membership = {
-    plan: 'Pro',
-    renews: 'Renews Jan 15',
-    detail: '$59 / month · Auto-renew on',
-};
-
-export const goals: Goal[] = [
-    { id: 'strength', label: 'Strength', percent: 70 },
-    { id: 'cardio', label: 'Cardio', percent: 45 },
-    { id: 'mobility', label: 'Mobility', percent: 88 },
-];
 
 export const styles = {
     card: 'rounded-2xl border border-line bg-surface',

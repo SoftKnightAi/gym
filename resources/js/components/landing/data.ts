@@ -18,6 +18,12 @@ export type Plan = {
     features: string[];
 };
 
+export type Stat = { value: string; label: string };
+
+export type Trainer = { name: string; role: string };
+
+export type Testimonial = { quote: string; name: string; meta: string };
+
 export const description =
     'Elite coaching, world-class equipment and a community that shows up. Start training with a free 7-day trial — no card required.';
 
@@ -26,102 +32,6 @@ export const navLinks: NavLink[] = [
     { label: 'Trainers', href: '#trainers' },
     { label: 'Membership', href: '#membership' },
     { label: 'Contact', href: '#footer' },
-];
-
-export const stats = [
-    { value: '12K+', label: 'Active members' },
-    { value: '80+', label: 'Classes / week' },
-    { value: '25', label: 'Elite coaches' },
-];
-
-export const programs: Program[] = [
-    {
-        title: 'Strength Lab',
-        level: 'Advanced',
-        sessions: '18 / wk',
-        icon: 'dumbbell',
-    },
-    {
-        title: 'HIIT Burn',
-        level: 'All levels',
-        sessions: '24 / wk',
-        icon: 'flame',
-    },
-    {
-        title: 'Olympic Lifting',
-        level: 'Intermediate',
-        sessions: '12 / wk',
-        icon: 'pulse',
-    },
-    {
-        title: 'Recovery',
-        level: 'Beginner',
-        sessions: '10 / wk',
-        icon: 'heart',
-    },
-];
-
-export const trainers = [
-    { name: 'Marcus Vale', role: 'Head Strength Coach' },
-    { name: 'Elena Cruz', role: 'HIIT & Conditioning' },
-    { name: 'Dev Okafor', role: 'Olympic Lifting' },
-    { name: 'Sara Kim', role: 'Mobility & Yoga' },
-];
-
-export const plans: Plan[] = [
-    {
-        name: 'Starter',
-        price: '$29',
-        featured: false,
-        features: [
-            'Full gym access',
-            '2 classes / week',
-            'Locker rooms',
-            'App tracking',
-        ],
-    },
-    {
-        name: 'Pro',
-        price: '$59',
-        featured: true,
-        features: [
-            'Everything in Starter',
-            'Unlimited classes',
-            '1 PT session / mo',
-            'Body comp scans',
-            '2 guest passes',
-        ],
-    },
-    {
-        name: 'Elite',
-        price: '$99',
-        featured: false,
-        features: [
-            'Everything in Pro',
-            '4 PT sessions / mo',
-            'Recovery suite',
-            'Nutrition plan',
-            'Priority booking',
-        ],
-    },
-];
-
-export const testimonials = [
-    {
-        quote: 'Dropped 12kg and hit a deadlift PR in six months. The coaches actually know your name.',
-        name: 'Jordan P.',
-        meta: 'Member · 2 yrs',
-    },
-    {
-        quote: 'The class schedule fits around work perfectly and booking takes about ten seconds.',
-        name: 'Amara T.',
-        meta: 'Member · 1 yr',
-    },
-    {
-        quote: 'Best equipment in the city. The 24/7 access changed my whole routine.',
-        name: 'Leo M.',
-        meta: 'Member · 3 yrs',
-    },
 ];
 
 export const footerColumns: { heading: string; links: NavLink[] }[] = [

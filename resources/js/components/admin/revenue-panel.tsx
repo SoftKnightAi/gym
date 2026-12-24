@@ -1,6 +1,6 @@
-import { revenue, styles } from './data';
+import { styles, type Revenue } from './data';
 
-export default function RevenuePanel() {
+export default function RevenuePanel({ revenue }: { revenue: Revenue }) {
     return (
         <section className={`p-5 ${styles.card}`}>
             <div className="flex items-center justify-between">

@@ -1,9 +1,9 @@
 import { Link } from '@inertiajs/react';
 import { useJoinHref } from '@/hooks/use-join-href';
 import { ArrowRightIcon, DumbbellIcon, LocationIcon, PlayIcon } from './icons';
-import { description, stats, styles } from './data';
+import { description, styles, type Stat } from './data';
 
-export default function Hero() {
+export default function Hero({ stats }: { stats: Stat[] }) {
     const joinHref = useJoinHref();
 
     return (

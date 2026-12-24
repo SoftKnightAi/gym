@@ -1,9 +1,23 @@
 import { Link } from '@inertiajs/react';
 import { ArrowRightIcon } from '@/components/landing/icons';
 import { booking } from '@/routes';
-import { nextSession, styles } from './data';
+import { styles } from './data';
 
-export default function NextSessionCard() {
+type NextSession = {
+    eyebrow: string;
+    title: string;
+    detail: string;
+};
+
+export default function NextSessionCard({
+    nextSession,
+}: {
+    nextSession: NextSession | null;
+}) {
+    if (nextSession === null) {
+        return null;
+    }
+
     return (
         <section className="flex flex-wrap items-center justify-between gap-6 rounded-2xl bg-volt p-6">
             <div>

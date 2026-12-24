@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5c665e0cc1aa6c3fe4bab97919a5839f",
+    "content-hash": "0f6e6e036f21b841aafef774148e6b1b",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -8059,6 +8059,88 @@
     ],
     "packages-dev": [
         {
+            "name": "albertoarena/laravel-truss",
+            "version": "v1.16.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/albertoarena/laravel-truss.git",
+                "reference": "8767b7e671a4fa3f04d87c0c36408b3098d16d5e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/albertoarena/laravel-truss/zipball/8767b7e671a4fa3f04d87c0c36408b3098d16d5e",
+                "reference": "8767b7e671a4fa3f04d87c0c36408b3098d16d5e",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/contracts": "^12.0 || ^13.0",
+                "illuminate/support": "^12.0 || ^13.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "laravel/mcp": "^1.0",
+                "laravel/pint": "^1.18",
+                "orchestra/testbench": "^10.0 || ^11.0",
+                "pestphp/pest": "^3.5 || ^4.0 || ^5.3",
+                "symfony/console": "^7.0 || ^8.0"
+            },
+            "suggest": {
+                "laravel/mcp": "Enables the optional read-only, structure-only Truss MCP server (Truss as AI context). Opt in with `composer require laravel/mcp`. Needs Laravel >= 12.41.1 or 13."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "AlbertoArena\\Truss\\TrussServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "AlbertoArena\\Truss\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Alberto Arena",
+                    "email": "arena.alberto@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "A live database structure viewer for Laravel. Renders your schema (never data) as a scrollable, zoomable ER diagram.",
+            "homepage": "https://trussphp.com",
+            "keywords": [
+                "DBML",
+                "data-dictionary",
+                "database",
+                "database-diagram",
+                "er-diagram",
+                "erd",
+                "introspection",
+                "laravel",
+                "mermaid",
+                "migrations",
+                "schema"
+            ],
+            "support": {
+                "docs": "https://trussphp.com",
+                "issues": "https://github.com/albertoarena/laravel-truss/issues",
+                "source": "https://github.com/albertoarena/laravel-truss"
+            },
+            "funding": [
+                {
+                    "url": "https://ko-fi.com/albertoarena",
+                    "type": "ko-fi"
+                }
+            ],
+            "time": "2026-12-06T13:53:55+00:00",
+            "published-time": "2026-12-06T13:54:06+00:00"
+        },
+        {
             "name": "brianium/paratest",
             "version": "v7.29.0",
             "source": {
@@ -8229,6 +8311,69 @@
             ],
             "time": "2026-12-15T21:34:37+00:00",
             "published-time": "2026-12-15T21:35:17+00:00"
+        },
+        {
+            "name": "dgtlss/easyerd",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/dgtlss/easyerd.git",
+                "reference": "68123b883de49607d54e6cfbd45f266bdc0fabae"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/dgtlss/easyerd/zipball/68123b883de49607d54e6cfbd45f266bdc0fabae",
+                "reference": "68123b883de49607d54e6cfbd45f266bdc0fabae",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/console": "^11.0|^12.0|^13.0",
+                "illuminate/database": "^11.0|^12.0|^13.0",
+                "illuminate/support": "^11.0|^12.0|^13.0",
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^9.0|^10.0|^11.0",
+                "phpunit/phpunit": "^10.0|^11.0"
+            },
+            "type": "laravel-package",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Dgtlss\\EasyErd\\EasyErdServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Dgtlss\\EasyErd\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nathan Langer",
+                    "email": "nathanlanger@googlemail.com"
+                }
+            ],
+            "description": "A Laravel package to generate ERD diagrams from models and migrations",
+            "homepage": "https://github.com/dgtlss/easyerd",
+            "keywords": [
+                "diagram",
+                "erd",
+                "generator",
+                "laravel",
+                "package"
+            ],
+            "support": {
+                "issues": "https://github.com/dgtlss/easyerd/issues",
+                "source": "https://github.com/dgtlss/easyerd"
+            },
+            "time": "2026-10-16T23:59:41+00:00",
+            "published-time": "2026-10-17T00:00:43+00:00"
         },
         {
             "name": "fakerphp/faker",
