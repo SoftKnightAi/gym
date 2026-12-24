@@ -154,3 +154,99 @@
         @apply bg-background text-foreground;
     }
 }
+
+/* Ironhaus design system scope: maps the app tokens onto the shadcn variables so
+   shared primitives (Button, Input, Card, Checkbox) render in the site theme. */
+@layer components {
+    .ironhaus {
+        --background: var(--color-surface);
+        --foreground: var(--color-body);
+        --card: var(--color-surface);
+        --card-foreground: var(--color-body);
+        --popover: var(--color-surface);
+        --popover-foreground: var(--color-body);
+        --primary: var(--color-volt);
+        --primary-foreground: var(--color-ink);
+        --secondary: var(--color-elevated);
+        --secondary-foreground: var(--color-body);
+        --muted: var(--color-page);
+        --muted-foreground: var(--color-ash);
+        --accent: var(--color-elevated);
+        --accent-foreground: var(--color-body);
+        --destructive: #c04545;
+        --border: var(--color-line);
+        --input: var(--color-line);
+        --ring: var(--color-volt);
+        --radius: 0.75rem;
+
+        /* The utilities compile to these theme aliases, which are declared on
+           :root, so they must be re-declared here for the subtree to follow. */
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-popover: var(--popover);
+        --color-popover-foreground: var(--popover-foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-accent-foreground: var(--accent-foreground);
+        --color-destructive: var(--destructive);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-lg: var(--radius);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-sm: calc(var(--radius) - 4px);
+
+        background-color: var(--color-page);
+        color: var(--color-body);
+        font-family: var(--font-inter);
+    }
+
+    .dark .ironhaus {
+        --background: var(--color-body);
+        --foreground: var(--color-page);
+        --card: var(--color-body);
+        --card-foreground: var(--color-page);
+        --popover: var(--color-body);
+        --popover-foreground: var(--color-page);
+        --secondary: #22242a;
+        --secondary-foreground: var(--color-page);
+        --muted: var(--color-ink);
+        --muted-foreground: #b0b7c4;
+        --accent: #22242a;
+        --accent-foreground: var(--color-page);
+        --border: #2a2c31;
+        --input: #2a2c31;
+
+        background-color: var(--color-ink);
+        color: var(--color-page);
+    }
+}
+
+/* Kept out of the components layer so these win over the h-9 / rounded-md
+   utilities baked into the shared primitives. */
+@layer utilities {
+    .ironhaus :is([data-slot='input'], [data-slot='button']) {
+        block-size: 2.75rem;
+        border-radius: var(--radius);
+        font-size: 0.9375rem;
+    }
+
+    .ironhaus [data-slot='input'] {
+        padding-inline: 1rem;
+    }
+
+    .ironhaus [data-slot='button'] {
+        font-weight: 600;
+    }
+
+    .ironhaus [data-slot='card'] {
+        border-radius: calc(var(--radius) + 0.5rem);
+    }
+}

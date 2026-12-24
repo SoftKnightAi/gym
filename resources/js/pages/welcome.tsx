@@ -1,6 +1,6 @@
 import { Head } from '@inertiajs/react';
 import CtaBanner from '@/components/landing/cta-banner';
-import { description, fontsUrl } from '@/components/landing/data';
+import { description } from '@/components/landing/data';
 import Hero from '@/components/landing/hero';
 import Pricing from '@/components/landing/pricing';
 import Programs from '@/components/landing/programs';
@@ -14,13 +14,6 @@ export default function Welcome() {
         <>
             <Head title="Ironhaus Fitness — Forge Your Strongest Self">
                 <meta name="description" content={description} />
-                <link rel="preconnect" href="https://fonts.googleapis.com" />
-                <link
-                    rel="preconnect"
-                    href="https://fonts.gstatic.com"
-                    crossOrigin="anonymous"
-                />
-                <link href={fontsUrl} rel="stylesheet" />
             </Head>
 
             <div className="min-h-screen bg-page font-inter text-body antialiased">

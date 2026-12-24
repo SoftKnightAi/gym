@@ -18,9 +18,6 @@ export type Plan = {
     features: string[];
 };
 
-export const fontsUrl =
-    'https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap';
-
 export const description =
     'Elite coaching, world-class equipment and a community that shows up. Start training with a free 7-day trial — no card required.';
 
